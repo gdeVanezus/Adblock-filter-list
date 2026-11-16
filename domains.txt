@@ -38,3 +38,12 @@ ca.diia.gov.ua
 guide.diia.gov.ua
 asbn.minjust.gov.ua
 www.bbu.gv.at
+
+vfx-api.mvs.gov.ua
+zp.tax.gov.ua
+mvs.gov.ua
+e-driver.mvs.gov.ua
+tax.gov.ua
+bdr.mvs.gov.ua
+lv.tax.gov.ua
+www.tax.gov.ua
