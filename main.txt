@@ -388,6 +388,8 @@ chatgpt.com##.text-token-text-secondary.text-xs.border-token-border-light.border
 chatgpt.com##.focus-visible\:outline-0.transition.px-1.rounded-full.justify-center.items-center.w-10.h-10.flex.radix-state-open\:text-token-text-secondary.hover\:bg-token-surface-hover.hover\:text-token-text-primary.text-token-text-secondary
 chatgpt.com##.dark\:text-black.dark\:bg-white.dark\:border-transparent.text-white.p-3.bg-black.border-b.justify-between.items-center.min-h-16.h-auto.flex.border-main-surface-secondary
 chatgpt.com##.focus-visible\:outline-0.transition.px-1.rounded-full.justify-center.items-center.w-10.h-10.flex.radix-state-open\:text-token-text-secondary.hover\:bg-token-surface-hover.hover\:text-token-text-primary.text-token-text-secondary
+15.12
+chatgpt.com##div.mx-auto.w-full.max-w-\[270px\]
 
 
 
