@@ -955,6 +955,8 @@ elements.envato.com##a.jwKmG4aP:nth-of-type(7)
 elements.envato.com##a.jwKmG4aP:nth-of-type(6)
 elements.envato.com##a.jwKmG4aP:nth-of-type(5)
 elements.envato.com##a.jwKmG4aP:nth-of-type(3)
+19.12.2026
+app.envato.com##div.ds-b1394h4wa.ds-b1394h4zc.ds-b1394h5y6.ds-b1394h5ns.ds-b1394h530.ds-b1394h5de.ds-b1394h8lb.ds-b1394h8pl.ds-b1394h8h1.ds-b1394h8cr.ds-b1394h56.ds-b1394h99v.ds-b1394h67y.ds-b1394h6s4[data-cy][role][aria-label]
 
 
 
