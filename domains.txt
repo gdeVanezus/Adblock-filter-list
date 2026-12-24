@@ -47,3 +47,6 @@ tax.gov.ua
 bdr.mvs.gov.ua
 lv.tax.gov.ua
 www.tax.gov.ua
+
+billing.stripe.com
+stripe.com
